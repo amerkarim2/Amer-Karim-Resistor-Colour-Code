@@ -1,0 +1,19 @@
+{
+  "name": "amer-karim-resistor-colour-code",
+  "version": "1.0.0",
+  "description": "A resistor read from its colour bands and a value turned back into bands, with the tolerance limits - an Arabic physics study tool",
+  "main": "lib.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "physics",
+    "electronics",
+    "resistor",
+    "colour code",
+    "arabic",
+    "thanawiya"
+  ],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
